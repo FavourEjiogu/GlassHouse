@@ -1,0 +1,35 @@
+# GlassHouse License
+
+This repository uses a dual-license model to ensure educational content remains free and protected from commercial exploitation, while allowing the technical components to be improved by the community.
+
+## 1. Documentation & Educational Content
+The following materials are licensed under the **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**:
+- All `.md` files (README, legal-ethics, medium, getting-started, etc.)
+- All training guides and walkthroughs.
+- All screenshots and visual assets.
+
+**You are free to:**
+- **Share**: Copy and redistribute the material in any medium or format.
+- **Adapt**: Remix, transform, and build upon the material.
+
+**Under the following terms:**
+- **Attribution**: You must give appropriate credit.
+- **Non-Commercial**: You may **NOT** use the material for commercial purposes (e.g., selling access in a paid course).
+- **ShareAlike**: If you remix, transform, or build upon the material, you must distribute your contributions under the same license.
+
+## 2. Source Code & Laboratory Environments
+The following materials are licensed under the **GNU General Public License v3.0 (GPL-3.0)**:
+- All source code for vulnerable applications.
+- All `Dockerfile` and `docker-compose.yml` configurations.
+- All automated testing scripts (`tests/`).
+
+**This ensures that:**
+- The tools remain open-source.
+- Any improvements to the labs are shared with the community.
+- The software is provided "as-is" with no warranty.
+
+---
+
+For the full legal text of these licenses, please visit:
+- [CC BY-NC-SA 4.0 Legal Code](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)
+- [GPL v3.0 Legal Code](https://www.gnu.org/licenses/gpl-3.0.html)
