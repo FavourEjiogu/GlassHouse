@@ -1,0 +1,2 @@
+# chore(deps): add flask dependency for inband sqli lab
+flask
