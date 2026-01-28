@@ -1,0 +1,18 @@
+# chore(docker): configure isolated compose service for inband sqli
+# docker-compose for sqli-inband submodule
+services:
+  vulnerable:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5001:5001"
+    restart: always
+
+  fixed:
+    build:
+      context: .
+      dockerfile: Dockerfile.fixed
+    ports:
+      - "5002:5001"
+    restart: always
