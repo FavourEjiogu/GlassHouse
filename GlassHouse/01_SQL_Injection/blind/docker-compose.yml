@@ -1,0 +1,17 @@
+# chore(docker): configure compose services for blind sqli lab
+services:
+  vulnerable:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5011:5011"
+    restart: always
+
+  fixed:
+    build:
+      context: .
+      dockerfile: Dockerfile.fixed
+    ports:
+      - "5012:5011"
+    restart: always
