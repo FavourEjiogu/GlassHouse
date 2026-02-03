@@ -1,0 +1,17 @@
+# chore(docker): configure compose services for time-based sqli lab
+services:
+  vulnerable:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5021:5021"
+    restart: always
+
+  fixed:
+    build:
+      context: .
+      dockerfile: Dockerfile.fixed
+    ports:
+      - "5022:5021"
+    restart: always
