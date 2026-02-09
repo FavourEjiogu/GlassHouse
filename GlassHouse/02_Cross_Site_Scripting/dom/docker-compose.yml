@@ -1,0 +1,17 @@
+# chore(docker): configure compose services for dom xss lab
+services:
+  vulnerable:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5051:5006"
+    restart: always
+
+  fixed:
+    build:
+      context: .
+      dockerfile: Dockerfile.fixed
+    ports:
+      - "5052:5006"
+    restart: always

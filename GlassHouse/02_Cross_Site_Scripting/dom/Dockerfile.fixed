@@ -1,0 +1,14 @@
+# chore(docker): add fixed dockerfile for dom xss
+FROM python:3.10-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Use the fixed app file
+COPY app_fixed.py app.py
+
+EXPOSE 5006
+
+CMD ["python", "app.py"]
