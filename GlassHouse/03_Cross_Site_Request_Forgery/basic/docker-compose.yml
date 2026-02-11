@@ -1,0 +1,25 @@
+# chore(docker): configure compose services for csrf lab
+version: '3.8'
+
+services:
+  vulnerable:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5007:5007"
+    networks:
+      - glasshouse-net
+
+  fixed:
+    build:
+      context: .
+      dockerfile: Dockerfile.fixed
+    ports:
+      - "5008:5008"
+    networks:
+      - glasshouse-net
+
+networks:
+  glasshouse-net:
+    driver: bridge

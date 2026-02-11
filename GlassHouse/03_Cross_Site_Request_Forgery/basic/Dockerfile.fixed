@@ -1,0 +1,8 @@
+# chore(docker): add fixed dockerfile for csrf lab
+FROM node:18-slim
+WORKDIR /app
+COPY package.json .
+RUN npm install
+COPY app_fixed.js .
+EXPOSE 5008
+CMD ["node", "app_fixed.js"]
