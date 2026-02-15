@@ -1,0 +1,7 @@
+# chore(docker): add dockerfile for idor lab
+FROM node:18-slim
+WORKDIR /app
+COPY package.json .
+RUN npm install
+COPY . .
+CMD ["node", "app.js"]
