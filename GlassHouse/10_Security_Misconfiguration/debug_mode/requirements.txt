@@ -1,0 +1,2 @@
+# chore(deps): add flask dependency for debug mode lab
+flask
